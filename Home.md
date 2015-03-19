@@ -3,7 +3,7 @@
 ``Deep-syntactic" dependency structures that capture the argumentative, attributive and coordinative relations between full words of a sentence have a great potential for a number of NLP-applications. The abstraction degree of these structures is in between the output of a syntactic dependency parser (connected trees defined over all words of a sentence and language-specific grammatical functions) and the output of a semantic parser (forests of trees defined over individual lexemes or phrasal chunks and abstract semantic role labels which capture the argument structure of predicative elements, dropping all attributive and coordinative dependencies). We propose a parser that delivers deep syntactic structures as output.
 
 <ul>
-  <li>Download of the Deep-Syntactic Parser: <a href="https://drive.google.com/file/d/0B8nESzOdPhLsS1lIZDJtbWdMVXc/edit?usp=sharing">deepParser.jar</a>
+  <li>Download of the Deep-Syntactic Parser: <a href="https://drive.google.com/file/d/0B8nESzOdPhLsWHlfX2FESDJSd3M/view?usp=sharing">deepParser.jar</a>
 </li>
   <li>Download of the evaluation script: <a href="https://drive.google.com/file/d/0B8nESzOdPhLsa3NIei1ZX0QwMkE/edit?usp=sharing">evaluation.jar</a>
 </li>
@@ -61,7 +61,7 @@ Follow the instructions of Mate joint parser but you will end up running a scrip
 Something like this would do, though you can come up with any script in any programming language. See conll2009 data format <a href="https://ufal.mff.cuni.cz/conll2009-st/task-description.html"> here</a>.
 <br>
 
-<pre>cat outMate.txt | awk 'NF==0{print "\t"} NF{print $1, $4, $4, $4, $6, $6, $8, $8, $10, $10, $12, $12, $13, $14}' OFS="\t" > outputSurfaceParser.txt</pre>
+<pre>cat outMate.txt | awk 'NF==0{print ""} NF{print $1, $4, $4, $4, $6, $6, $8, $8, $10, $10, $12, $12, $13, $14}' OFS="\t" > outputSurfaceParser.txt</pre>
 
 <strong>Important note:</strong>
 The Deep-Syntactic parser has as input <a href="https://ufal.mff.cuni.cz/conll2009-st/task-description.html">CoNLL09 data format files</a>. In the deep syntax and surface syntax versions.
@@ -77,7 +77,7 @@ This means that the input should have this columns filled and it should be corre
 (the flag -t 1 will train and parse, if it is 0 then it will only parse)
 
 <img src="http://taln.upf.edu/system/files/resources_files/dsynt.jpg" width=630/>
-<br>(in the figure, "transducer" refers to Deep-Syntax parser)
+<br><p>(in the figure, "transducer" refers to Deep-Syntax parser)</p>
 ------------
 
 <h3> EVALUATION </h3>
@@ -104,5 +104,3 @@ Please, cite the following paper if you use the <b>Spanish corpus</b>.
 </ul>
 
 If you have any doubts, please, do not hesitate and contact the authors.
-
-
