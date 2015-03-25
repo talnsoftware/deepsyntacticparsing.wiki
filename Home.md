@@ -100,6 +100,9 @@ Please, cite the following paper if you use the <b>deep-syntactic parser</b>.
 <li>Miguel Ballesteros, Bernd Bohnet, Simon Mille and Leo Wanner. 2014. Deep-Syntactic Parsing. The 24th International Conference on Computational Linguistics (COLING 2014), Dublin, Ireland. </li>
 </ul>
 
+There is a demo paper accepted at NAACL 2015.
+<li>Joan Soler Company, Miguel Ballesteros, Bernd Bohnet, Simon Mille and Leo Wanner. 2014. Visualizing Deep-Syntactic Parser Output. NAACL 2015, Denver, USA. </li>
+</ul>
 Please, cite the following paper if you use the <b>Spanish corpus</b>.
 <ul>
 <li>Simon Mille, Alicia Burga and Leo Wanner. 2013. Ancora-UPF: A Multi-Level Annotation of Spanish. The 2nd International conference on Dependency Linguistics (DEPLING 2013)</li>
