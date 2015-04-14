@@ -5,7 +5,7 @@
 You can try an online version of the parser: http://dparse.multisensor.taln.upf.edu/main
 
 <ul>
-  <li>Download of the Deep-Syntactic Parser: <a href="https://drive.google.com/file/d/0B8nESzOdPhLsWHlfX2FESDJSd3M/view?usp=sharing">deepParser.jar</a>
+  <li>Download of the Deep-Syntactic Parser: <a href="https://drive.google.com/file/d/0B8nESzOdPhLsSURNMERmalRxeE0/view?usp=sharing">deepParser.jar</a>
 </li>
   <li>Download of the evaluation script: <a href="https://drive.google.com/file/d/0B8nESzOdPhLsa3NIei1ZX0QwMkE/edit?usp=sharing">evaluation.jar</a>
 </li>
