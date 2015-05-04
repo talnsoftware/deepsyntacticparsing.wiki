@@ -110,3 +110,4 @@ Please, cite the following paper if you use the <b>Spanish corpus</b>.
 </ul>
 
 If you have any doubts, please, do not hesitate and contact the authors.
+Note that you need a LDC license (for the Penn treebank) to use the English version of the parser.
